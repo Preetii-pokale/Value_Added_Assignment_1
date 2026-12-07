@@ -390,3 +390,58 @@ body {
     flex-shrink: 0;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16);
 }
+
+/* ---------------- Responsive Layout Breakpoints ---------------- */
+@media (max-width: 960px) {
+    .search-bar {
+        flex-wrap: wrap;
+        padding: 18px 20px;
+    }
+
+    .search-field {
+        flex: 1 1 200px;
+    }
+
+    .search-divider {
+        display: none;
+    }
+
+    .search-btn {
+        width: 100%;
+    }
+
+    .destinations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 680px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero-section {
+        padding: 44px 0 76px;
+        background-position: center;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .heading-line {
+        width: 28px;
+    }
+
+    .section-title {
+        font-size: 1.38rem;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -133,6 +133,8 @@ body {
 .btn-primary:hover {
     background-color: var(--primary-purple-hover);
     border-color: var(--primary-purple-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(99, 46, 230, 0.28);
 }
 
 .nav-cta {
@@ -211,6 +213,7 @@ body {
     max-width: 980px;
     margin: 0 auto;
     background-color: var(--bg-white);
+    border: 1px solid rgba(232, 233, 242, 0.9);
     border-radius: 14px;
     padding: 14px 18px 14px 28px;
     box-shadow: var(--shadow-search);
@@ -321,6 +324,13 @@ body {
     border-radius: 14px;
     overflow: hidden;
     box-shadow: var(--shadow-card);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    cursor: pointer;
+}
+
+.destination-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 28px rgba(22, 22, 42, 0.14);
 }
 
 .destination-img {
@@ -328,6 +338,11 @@ body {
     height: 100%;
     object-fit: cover;
     display: block;
+    transition: transform 0.35s ease;
+}
+
+.destination-card:hover .destination-img {
+    transform: scale(1.05);
 }
 
 /* Bottom dark gradient ensures white location text stays legible over bright scenery */

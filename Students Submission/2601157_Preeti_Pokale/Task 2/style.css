@@ -199,7 +199,7 @@ body {
 .welcome-banner {
     background: var(--banner-bg);
     border-radius: 14px;
-    padding: 22px 32px;
+    padding: 20px 36px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -225,7 +225,7 @@ body {
 }
 
 .welcome-illustration img {
-    height: 142px;
+    height: 150px;
     width: auto;
     display: block;
 }
@@ -252,21 +252,21 @@ body {
     box-shadow: 0 6px 16px rgba(20, 20, 43, 0.06);
 }
 
-/* Pastel background colors matched to each stat icon theme */
+/* Exact sampled pastel backgrounds so each icon blends seamlessly into its stat card */
 .stat-courses {
-    background-color: #ebe7fb;
+    background-color: #eee9fd;
 }
 
 .stat-assignments {
-    background-color: #ddf6e7;
+    background-color: #ecf9f0;
 }
 
 .stat-progress {
-    background-color: #fef3d6;
+    background-color: #fef6e3;
 }
 
 .stat-due {
-    background-color: #fde6ea;
+    background-color: #ffedf1;
 }
 
 .stat-icon {
@@ -413,4 +413,80 @@ body {
     padding: 5px 12px;
     border-radius: 8px;
     flex-shrink: 0;
+}
+
+/* ---------------- Responsive Breakpoints ---------------- */
+@media (max-width: 1120px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 820px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 16px 20px;
+    }
+
+    .sidebar-brand {
+        padding-bottom: 14px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .sidebar-link {
+        padding: 9px 14px;
+    }
+
+    .sidebar-divider {
+        margin: 14px 0 10px;
+    }
+
+    .welcome-banner {
+        flex-direction: column;
+        text-align: center;
+        padding: 24px 20px;
+    }
+
+    .welcome-subtitle br {
+        display: none;
+    }
+}
+
+@media (max-width: 560px) {
+    .topbar,
+    .dashboard-content {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .list-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .progress-group {
+        width: 100%;
+        align-items: flex-start;
+    }
+
+    .progress-track {
+        width: 100%;
+    }
 }

@@ -55,8 +55,37 @@
 
         <!-- Main Workspace Container -->
         <div class="main-wrapper">
+            <!-- Top Header Bar: displays current view title alongside notification and user profile controls -->
+            <header class="topbar">
+                <h1 class="page-title">Dashboard</h1>
+
+                <div class="topbar-actions">
+                    <button type="button" class="notification-btn" aria-label="Notifications">
+                        <img src="Assets/16.png" alt="Notifications" class="notification-icon">
+                    </button>
+
+                    <div class="user-profile">
+                        <img src="Assets/15.png" alt="Prathmesh profile avatar" class="user-avatar">
+                        <span class="user-name">Prathmesh</span>
+                        <span class="chevron-down" aria-hidden="true"></span>
+                    </div>
+                </div>
+            </header>
+
             <main class="dashboard-content">
-                <!-- Sections will be added step by step -->
+                <!-- Welcome Banner: highlights user greeting and pairs copy with study illustration -->
+                <section class="welcome-banner">
+                    <div class="welcome-text">
+                        <h2 class="welcome-heading">Welcome Back, Prathmesh! 👋</h2>
+                        <p class="welcome-subtitle">
+                            Continue your learning journey and complete your<br>
+                            pending assignments.
+                        </p>
+                    </div>
+                    <div class="welcome-illustration">
+                        <img src="Assets/18.png" alt="Laptop with books and potted plant">
+                    </div>
+                </section>
             </main>
         </div>
 

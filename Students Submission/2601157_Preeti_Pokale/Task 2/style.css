@@ -122,6 +122,110 @@ body {
     min-width: 0;
 }
 
+/* ---------------- Top Header Bar ---------------- */
+.topbar {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-light);
+    padding: 16px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.page-title {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    letter-spacing: -0.015em;
+}
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.notification-btn {
+    background: none;
+    border: none;
+    padding: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.notification-icon {
+    height: 24px;
+    width: auto;
+    display: block;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #24243e;
+}
+
+/* Pure CSS chevron indicator next to the user's name */
+.chevron-down {
+    width: 7px;
+    height: 7px;
+    border-right: 1.8px solid #55586b;
+    border-bottom: 1.8px solid #55586b;
+    transform: rotate(45deg);
+    margin-top: -3px;
+}
+
 .dashboard-content {
     padding: 24px 32px 36px;
+}
+
+/* ---------------- Welcome Banner ---------------- */
+.welcome-banner {
+    background: var(--banner-bg);
+    border-radius: 14px;
+    padding: 22px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.welcome-heading {
+    font-size: 1.55rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    margin-bottom: 8px;
+    letter-spacing: -0.015em;
+}
+
+.welcome-subtitle {
+    font-size: 0.96rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+.welcome-illustration {
+    flex-shrink: 0;
+}
+
+.welcome-illustration img {
+    height: 142px;
+    width: auto;
+    display: block;
 }

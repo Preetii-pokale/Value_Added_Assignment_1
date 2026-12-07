@@ -35,3 +35,107 @@ body {
     margin: 0 auto;
     padding: 0 32px;
 }
+
+/* ---------------- Header Navigation ---------------- */
+.navbar {
+    background-color: var(--bg-white);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 74px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--text-dark);
+}
+
+/* Rotate the upright airplane icon clockwise to match the upward takeoff angle */
+.logo-icon {
+    width: 26px;
+    height: auto;
+    transform: rotate(42deg);
+    display: block;
+}
+
+.logo-text {
+    font-size: 1.32rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+    height: 100%;
+}
+
+.nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 4px;
+    text-decoration: none;
+    font-size: 0.96rem;
+    font-weight: 500;
+    color: var(--nav-text);
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--primary-purple);
+}
+
+.nav-link.active {
+    color: var(--primary-purple);
+    font-weight: 600;
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: -4px;
+    right: -4px;
+    bottom: 0;
+    height: 3px;
+    background-color: var(--primary-purple);
+    border-radius: 3px 3px 0 0;
+}
+
+/* ---------------- Shared Buttons ---------------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.15s ease, border-color 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--primary-purple);
+    color: var(--bg-white);
+    border: 1.5px solid var(--primary-purple);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-purple-hover);
+    border-color: var(--primary-purple-hover);
+}
+
+.nav-cta {
+    padding: 9px 22px;
+    font-size: 0.92rem;
+}

@@ -198,3 +198,84 @@ body {
     background-color: rgba(255, 255, 255, 0.18);
     border-color: var(--bg-white);
 }
+
+/* ---------------- Floating Search Bar ---------------- */
+/* Negative top margin lifts the search card over the hero section boundary */
+.search-section {
+    position: relative;
+    z-index: 2;
+    margin-top: -42px;
+}
+
+.search-bar {
+    max-width: 980px;
+    margin: 0 auto;
+    background-color: var(--bg-white);
+    border-radius: 14px;
+    padding: 14px 18px 14px 28px;
+    box-shadow: var(--shadow-search);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.search-field {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.search-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.search-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.search-label {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    line-height: 1.25;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    width: 100%;
+    margin-top: 2px;
+}
+
+.search-divider {
+    width: 1px;
+    height: 36px;
+    background-color: #e4e5ef;
+    flex-shrink: 0;
+}
+
+.search-btn {
+    padding: 13px 26px;
+    font-size: 0.95rem;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.search-btn-icon {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    display: block;
+}

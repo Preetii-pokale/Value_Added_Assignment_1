@@ -1,0 +1,127 @@
+/* Color palette and spacing tokens shared across the Student Portal dashboard */
+:root {
+    --sidebar-bg: #1e1a4a;
+    --sidebar-active: linear-gradient(90deg, #7446f2 0%, #6132e3 100%);
+    --sidebar-hover: rgba(255, 255, 255, 0.08);
+    --sidebar-text: #d5d3eb;
+    --main-bg: #f8f9fc;
+    --card-bg: #ffffff;
+    --banner-bg: linear-gradient(135deg, #eeebff 0%, #e6e0fd 100%);
+    --primary-purple: #6332e6;
+    --track-purple: #e7e2fb;
+    --text-dark: #14142b;
+    --text-muted: #5d6075;
+    --border-light: #eaebf3;
+    --badge-bg: #fde7eb;
+    --badge-text: #df3a57;
+}
+
+/* Reset default margins and enable border-box sizing across all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--main-bg);
+    color: var(--text-dark);
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Two-column dashboard shell: fixed sidebar alongside flexible main workspace */
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ---------------- Sidebar Styles ---------------- */
+.sidebar {
+    width: 230px;
+    flex-shrink: 0;
+    background-color: var(--sidebar-bg);
+    color: var(--card-bg);
+    padding: 24px 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 10px 26px;
+}
+
+.brand-icon {
+    width: 38px;
+    height: auto;
+    display: block;
+}
+
+.brand-title {
+    display: flex;
+    flex-direction: column;
+    font-size: 1.22rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--card-bg);
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 11px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--sidebar-text);
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.sidebar-link:hover {
+    background-color: var(--sidebar-hover);
+    color: var(--card-bg);
+}
+
+.sidebar-link.active {
+    background: var(--sidebar-active);
+    color: var(--card-bg);
+    font-weight: 600;
+    box-shadow: 0 4px 14px rgba(97, 50, 227, 0.35);
+}
+
+.sidebar-icon {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.sidebar-divider {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    margin: 22px 8px 16px;
+}
+
+/* ---------------- Main Workspace ---------------- */
+.main-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.dashboard-content {
+    padding: 24px 32px 36px;
+}

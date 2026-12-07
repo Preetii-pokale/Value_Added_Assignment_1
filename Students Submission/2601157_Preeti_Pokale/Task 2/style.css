@@ -229,3 +229,68 @@ body {
     width: auto;
     display: block;
 }
+
+/* ---------------- Summary Statistics Cards ---------------- */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 22px;
+}
+
+.stat-card {
+    border-radius: 12px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(20, 20, 43, 0.06);
+}
+
+/* Pastel background colors matched to each stat icon theme */
+.stat-courses {
+    background-color: #ebe7fb;
+}
+
+.stat-assignments {
+    background-color: #ddf6e7;
+}
+
+.stat-progress {
+    background-color: #fef3d6;
+}
+
+.stat-due {
+    background-color: #fde6ea;
+}
+
+.stat-icon {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.stat-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-value {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: var(--text-dark);
+    line-height: 1.15;
+}
+
+.stat-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #46495d;
+    margin-top: 2px;
+}
